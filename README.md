@@ -84,18 +84,16 @@ Cellfie 3 targets Protégé 6.0.0-alpha-1, OWL API 5.5.1, and Java 11.
 The baseline is Cellfie 2.2.4, including its POI 5.4.0 spreadsheet support.
 Cellfie 2 remains the compatible line for Protégé 5.
 
-Build MappingMaster 3 first (`protegeproject/mapping-master`, development revision
-`9cb898c2e9d574a95dce788b4edf1105cf094279`) with `mvn --batch-mode clean install`,
-then run `mvn --batch-mode clean verify` here. CI pins that engine revision.
+Build with `mvn --batch-mode clean verify`. Maven resolves MappingMaster 3.0.0
+from Maven Central; no separate engine checkout or local installation is needed.
 MappingMaster is embedded in the Cellfie JAR; users install only
-`target/cellfie-3.0.0-SNAPSHOT.jar`, removing any older Cellfie JAR first.
+`target/cellfie-3.0.0.jar`, removing any older Cellfie JAR first.
 Protégé and OWL API are supplied by the host, and are not bundled inside Cellfie.
 
 The standard tag-triggered Protégé publishing workflow and `release` Maven
 profile sign and publish binary, source, and Javadoc artifacts to Maven Central.
-For release, publish MappingMaster 3 first, then update Cellfie's dependency to
-that release before publishing Cellfie with a numeric tag matching its POM version.
-Release and distribution/registry integration follow manual verification.
+Publish MappingMaster before a Cellfie release that depends on it. A numeric tag
+matching the POM version publishes Cellfie after manual verification.
 
 ### Manual migration smoke test
 

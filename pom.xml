@@ -3,7 +3,7 @@
 
    <groupId>edu.stanford.protege</groupId>
    <artifactId>cellfie</artifactId>
-   <version>3.0.0-SNAPSHOT</version>
+   <version>3.0.0</version>
    <packaging>bundle</packaging>
 
    <properties>
@@ -28,7 +28,7 @@
      <connection>scm:git:git@github.com:protegeproject/cellfie-plugin.git</connection>
      <developerConnection>scm:git:git@github.com:protegeproject/cellfie-plugin.git</developerConnection>
      <url>https://github.com/protegeproject/cellfie-plugin</url>
-     <tag>HEAD</tag>
+     <tag>3.0.0</tag>
     </scm>
 
    <dependencies>
@@ -47,7 +47,7 @@
       <dependency>
          <groupId>edu.stanford.protege</groupId>
          <artifactId>mapping-master</artifactId>
-         <version>3.0.0-SNAPSHOT</version>
+         <version>3.0.0</version>
       </dependency>
 
      <dependency>
